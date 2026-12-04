@@ -6,7 +6,7 @@ tangan, ESP32 mengubahnya menjadi tombol keyboard dan mengirimkannya lewat
 Bluetooth Low Energy (BLE HID) ke laptop.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/yiMMBzSnquQ
 
 ## Pemetaan gesture
 
