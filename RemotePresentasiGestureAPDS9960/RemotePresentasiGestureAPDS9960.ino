@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/yiMMBzSnquQ
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Remote Presentasi Gesture Tangan — ESP32 + APDS9960 + Bluetooth BLE HID
 //
 // Cara kerja: sensor gesture APDS9960 membaca arah gerakan tangan di atas
